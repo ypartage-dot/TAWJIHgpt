@@ -1,0 +1,17 @@
+
+{
+  "short_name": "TawjihGPT",
+  "name": "TawjihGPT - التوجيه المدرسي بالمغرب",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3443/3443338.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2563eb",
+  "background_color": "#f8fafc"
+}
